@@ -2,9 +2,9 @@
 
 | Устройство | Скачать | Версия |
 | --- | --- | --- |
-| 🖥 Windows | [Установщик](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN_Setup.exe) | v2.4.6 |
-| 📱 Android-телефон / планшет | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/latest/download/VAYT VPN.apk) | v2.4.6 |
-| 📺 Android TV / Google TV | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.0.4-build24/WebWhiteVPN-TV.apk) · [Релиз TV](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.0.4-build24) | v2.0.4 |
+| 🖥 Windows | [Установщик](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN_Setup.exe) | v2.4.8 |
+| 📱 Android-телефон / планшет | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN.apk) | v2.4.8 |
+| 📺 Android TV / Google TV | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.0.6-build28/WebWhiteVPN-TV.apk) · [Релиз TV](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.0.6-build28) | v2.0.6 |
 
 Это отдельные приложения для своих устройств. Устанавливайте обновления поверх старой версии, без удаления — подписки и настройки сохранятся. Возможность одновременного использования подписки определяется условиями её провайдера.
 
@@ -43,29 +43,29 @@ Windows, Android и TV используют общую систему обнов
 
 # Android v2.4.2 — исправление подписок (сборка 30)
 
-[Скачать Android](https://github.com/wfgrena-droid/VAYT/releases/latest/download/VAYT VPN.apk) · [Варианты под устройства и изменения](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.2-build30)
+[Скачать Android](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN.apk) · [Варианты под устройства и изменения](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.2-build30)
 
 # VAYT VPN v2.4.2 — Windows и Android
 
-[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.2/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.2/VAYT VPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.2)
+[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.2/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.2/WebWhiteVPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.2)
 
 Устанавливайте поверх текущей версии. Android: ARM32, ARM64, x86_64. Приложение v2.4.2 выбирает обновление под архитектуру автоматически.
 
 # VAYT VPN v2.4.1 — Windows и Android
 
-[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.1/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.1/VAYT VPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.1)
+[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.1/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.1/WebWhiteVPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.1)
 
 Устанавливайте поверх текущей версии. Android: ARM32, ARM64, x86_64. Приложение v2.4.1 выбирает обновление под архитектуру автоматически.
 
 # VAYT VPN v2.4.0 — Windows и Android
 
-[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0-build27/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0-build27/VAYT VPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.0-build27)
+[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0-build27/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0-build27/WebWhiteVPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.0-build27)
 
 Устанавливайте поверх текущей версии. Android: ARM32, ARM64, x86_64. Приложение v2.4.0 выбирает обновление под архитектуру автоматически.
 
 # VAYT VPN v2.4.0 — Windows и Android
 
-[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0/VAYT VPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.0)
+[Windows](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0/WebWhiteVPN_Setup.exe) · [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.4.0/WebWhiteVPN.apk) · [Все версии под устройства и список изменений](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.4.0)
 
 Устанавливайте поверх текущей версии. Android: ARM32, ARM64, x86_64. Приложение v2.4.0 выбирает обновление под архитектуру автоматически.
 
@@ -75,7 +75,7 @@ VPN-приложение для **Windows и Android**. Добавьте пер�
 
 ## Скачать: Android v2.3.12 / Windows v2.3.10
 
-- [Android — VAYT VPN.apk](https://github.com/wfgrena-droid/VAYT/releases/latest/download/VAYT VPN.apk) · Android 7.0+, ARM32 / ARM64 / x86_64 (универсальный APK).
+- [Android — универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN.apk) · Android 7.0+, ARM32 / ARM64 / x86_64 (универсальный APK).
 - [Windows — WebWhiteVPN_Setup.exe](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN_Setup.exe) · Windows x64.
 - [Все версии и описания изменений](https://github.com/wfgrena-droid/VAYT/releases).
 
