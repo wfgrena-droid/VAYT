@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | 🖥 Windows | [Установщик](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN_Setup.exe) | v2.4.8 |
 | 📱 Android-телефон / планшет | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/latest/download/WebWhiteVPN.apk) | v2.4.8 |
-| 📺 Android TV / Google TV | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.0.6-build28/WebWhiteVPN-TV.apk) · [Релиз TV](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.0.6-build28) | v2.0.6 |
+| 📺 Android TV / Google TV | [Универсальный APK](https://github.com/wfgrena-droid/VAYT/releases/download/v2.0.7-build29/WebWhiteVPN-TV.apk) · [Релиз TV](https://github.com/wfgrena-droid/VAYT/releases/tag/v2.0.7-build29) | v2.0.7 |
 
 Это отдельные приложения для своих устройств. Устанавливайте обновления поверх старой версии, без удаления — подписки и настройки сохранятся. Возможность одновременного использования подписки определяется условиями её провайдера.
 
